@@ -6,3 +6,14 @@ target/
 *.iml
 .vscode/
 *.log
+*.pdf
+
+/01-Séance1/
+/02-Séance2/
+/03-Séance3/
+/06-Séance6/
+/07-DS/
+/11-Séance11/
+/12-Séance12/
+/15-exams/
+/java-revision.txt
